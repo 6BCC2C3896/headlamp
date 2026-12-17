@@ -218,7 +218,7 @@
     "istanbul-lib-source-maps": "^5.0.6",
     "istanbul-reports": "^3.2.0",
     "typescript": "5.5.4",
-    "vite": "^7.3.6",
+    "vite": "^7.3.8",
     "vitest": "^4.1.12"
   },
   "overrides": {
@@ -242,12 +242,12 @@
     "dotenv": "^16.4.5",
     "electron-wix-msi": "^5.1.3",
     "find-process": "^1.4.10",
-    "glob": "^14.0.2",
-    "i18next": "^26.3.4",
+    "glob": "^14.0.7",
+    "i18next": "^27.2.13",
     "mkdirp": "^3.0.1",
     "nock": "^14.0.5",
     "shx": "^0.4.0",
-    "tar": "^8.0.4",
+    "tar": "^8.0.5",
     "yaml": "^2.6.1",
     "yargs": "^17.7.2"
   },
